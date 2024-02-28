@@ -56,15 +56,8 @@ How many different ordered pairs of people can be chosen from a group of five pe
 * To account for the restriction of pairs with repeated letters, we subtract the N pairs along the diagonal, leading to N^2 − N pairs.
 * This expression can be further written as N(N − 1), representing the general formula for selecting an ordered pair without repetition from a group of N individuals.
 # Remark 
-*  If we have two seats that need to be filled with the two committee members, then
-*  there are five possibilities for who goes in the first seat. And then for each of these
-*  possibilities, there are four possibilities for who goes in the second seat, because there
-*  are only four people left. So there are 5 · 4 = 20 ways to plop down the two people
-*  in the two seats. This is exactly the same reasoning as with the N! ways to assign N
-*  people to N seats, except that we’re stopping the assignment process after two seats.
-*  So wehave only the product 5 · 4 instead of the product 5 · 4 · 3 · 2 · 1. The number of
-*  ordered pairs we can pick from five people is therefore 5 · 4 = 20, as we found above.
-*  The preceding reasoning generalizes easily to the case where we pick ordered pairs
-*  from N people. There are N possibilities for who goes in the first seat, and then for
-*  each of these, there are N − 1 possibilities for who goes in the second seat. The total
-*  number of possible ordered pairs is therefore N(N − 1).
+* If there are two seats to be filled for the committee members, there are five possibilities for the first seat and four possibilities for the second seat (as there are only four people left). This results in 5 · 4 = 20 ways to place the two people in the two seats.
+
+* This reasoning aligns with the concept of N! (factorial) ways to assign N people to N seats, except we halt the assignment process after two seats. Hence, we have the product 5 · 4 instead of 5 · 4 · 3 · 2 · 1. Consequently, the number of ordered pairs we can choose from five people is 5 · 4 = 20, as previously determined.
+
+* This logic easily extends to the general case of picking ordered pairs from N people. There are N possibilities for the first seat, and for each of these, there are N − 1 possibilities for the second seat. Therefore, the total number of possible ordered pairs is N(N − 1).
