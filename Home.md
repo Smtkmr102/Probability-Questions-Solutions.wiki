@@ -56,10 +56,15 @@ How many different ordered pairs of people can be chosen from a group of five pe
 * To account for the restriction of pairs with repeated letters, we subtract the N pairs along the diagonal, leading to N^2 − N pairs.
 * This expression can be further written as N(N − 1), representing the general formula for selecting an ordered pair without repetition from a group of N individuals.
 # Remark 
- * If we have two seats that need to be filled with the two committee members, then there are five possibilities for who goes in the first seat. And then for each of these
-   possibilities, there are four possibilities for who goes in the second seat, because there are only four people left. So there are 5 · 4 = 20 ways to plop down the two people
-   in the two seats.
-* This is exactly the same reasoning as with the N! ways to assign N people to N seats, except that we’re stopping the assignment process after two seats.So wehave only the product 5 · 4  
-  instead of the product 5 · 4 · 3 · 2 · 1. The number of ordered pairs we can pick from five people is therefore 5 · 4 = 20, as we found above.The preceding reasoning generalizes easily to  
-  the case where we pick ordered pairs from N people. There are N possibilities for who goes in the first seat, and then for
-  each of these, there are N − 1 possibilities for who goes in the second seat. The total number of possible ordered pairs is therefore N(N − 1).
+*  If we have two seats that need to be filled with the two committee members, then
+*  there are five possibilities for who goes in the first seat. And then for each of these
+*  possibilities, there are four possibilities for who goes in the second seat, because there
+*  are only four people left. So there are 5 · 4 = 20 ways to plop down the two people
+*  in the two seats. This is exactly the same reasoning as with the N! ways to assign N
+*  people to N seats, except that we’re stopping the assignment process after two seats.
+*  So wehave only the product 5 · 4 instead of the product 5 · 4 · 3 · 2 · 1. The number of
+*  ordered pairs we can pick from five people is therefore 5 · 4 = 20, as we found above.
+*  The preceding reasoning generalizes easily to the case where we pick ordered pairs
+*  from N people. There are N possibilities for who goes in the first seat, and then for
+*  each of these, there are N − 1 possibilities for who goes in the second seat. The total
+*  number of possible ordered pairs is therefore N(N − 1).
